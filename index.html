@@ -1,1 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nitan Jasrotia | Portfolio</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #fff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.4rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.4rem;
+    }
+    header p.subtitle {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin-bottom: 1.2rem;
+    }
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      font-size: 0.95rem;
+    }
+    .contact-links a, .contact-links span {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .contact-links a:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    main {
+      max-width: 920px;
+      margin: 2rem auto;
+      padding: 0 1.2rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.8rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.35rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.2rem;
+    }
+    .item {
+      margin-bottom: 1.3rem;
+    }
+    .item:last-child { margin-bottom: 0; }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+    .item-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+    .item-date {
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .item-sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.35rem;
+      font-size: 0.96rem;
+    }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .skill-tag {
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 0.4rem 0.85rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .cert-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 0.5rem 1.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
 
+  <header>
+    <h1>NITAN JASROTIA</h1>
+    <p class="subtitle">MBA Candidate | Marketing, Operations &amp; Business Analytics</p>
+    <div class="contact-links">
+      <a href="mailto:nitanjasrotia099@gmail.com">nitanjasrotia099@gmail.com</a>
+      <a href="tel:+917051564610">+91 7051564610</a>
+      <a href="https://www.linkedin.com/in/nitanjasrotia" target="_blank" rel="noopener">LinkedIn Profile</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- INTERNSHIP -->
+    <section>
+      <h2>Internship Experience</h2>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Customer Sales &amp; Service Intern</span>
+          <span class="item-date">Maruti Suzuki</span>
+        </div>
+        <ul>
+          <li>Understood customer requirements and recommended suitable Maruti Suzuki vehicles based on budget, lifestyle, and preferences.</li>
+          <li>Interacted professionally with customers to assist them in evaluating vehicle options according to their needs.</li>
+          <li>Explained vehicle features, benefits, and value propositions to support informed customer decisions.</li>
+          <li>Supported customer engagement and promotional activities during the sales process.</li>
+          <li>Developed practical skills in sales, customer service, CRM, communication, negotiation, teamwork, and problem solving.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h2>Projects &amp; Live Projects</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Scents with Benefits (Brand Sell) — Revenue Generation Project</span>
+          <span class="item-date">Sep – Oct 2026</span>
+        </div>
+        <div class="item-sub">MKTM503 | Group Project</div>
+        <ul>
+          <li>Branded an unbranded herbal face pack and sold it to campus students—creating the brand name, logo, label, jar packaging, and Instagram page.</li>
+          <li>Sold 78 jars generating <strong>Rs 21,073 revenue</strong> and <strong>Rs 10,827 profit</strong> (51.4% net profit margin), exceeding the Rs 20,000 target.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Operations Management and Research-I</span>
+          <span class="item-date">Oct – Nov 2026</span>
+        </div>
+        <div class="item-sub">OPRM639 | Group Project</div>
+        <ul>
+          <li>Interacted with company representatives to analyze Supply Chain Management processes.</li>
+          <li>Identified operational bottlenecks across inventory, logistics, and delivery, and proposed cost-reduction strategies.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Organizational Behavior &amp; Human Resource Dynamics (I &amp; II)</span>
+          <span class="item-date">Sep – Nov 2026</span>
+        </div>
+        <div class="item-sub">MGNM581 &amp; HRMM504 | Group Projects</div>
+        <ul>
+          <li>Collaborated with HR professionals and companies to identify workplace challenges and design practical solutions with a supporting poster.</li>
+          <li>Co-designed a conceptual mobile application tailored for HR professionals.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section>
+      <h2>Research Work</h2>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Corporate Finance-I: Five-Year Financial Analysis of Wipro Limited</span>
+          <span class="item-date">Sep 2026</span>
+        </div>
+        <div class="item-sub">FINM542</div>
+        <ul>
+          <li>Conducted a five-year financial analysis of Wipro Limited (FY2021–22 to FY2025–26), examining debt, equity, and financing trends.</li>
+          <li>Calculated Cost of Debt, Cost of Equity using CAPM, and Weighted Average Cost of Capital (WACC).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Master of Business Administration (MBA)</span>
+          <span class="item-date">Jul 2026 – Present</span>
+        </div>
+        <div class="item-sub">Lovely Professional University</div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Bachelor of Business Administration (BBA)</span>
+          <span class="item-date">Jul 2023 – Jul 2026</span>
+        </div>
+        <div class="item-sub">University of Jammu (Jammu University)</div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Secondary &amp; Senior Secondary</span>
+          <span class="item-date">2022 – 2023</span>
+        </div>
+        <div class="item-sub">S D Heritage Scholars School, Kathua, Jammu &amp; Kashmir</div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+      <h2>Skills Summary</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">MS-Excel</span>
+        <span class="skill-tag">Power BI</span>
+        <span class="skill-tag">MS-Word</span>
+        <span class="skill-tag">Customer Relationship Management (CRM)</span>
+        <span class="skill-tag">Customer Service</span>
+        <span class="skill-tag">Communication</span>
+        <span class="skill-tag">Problem Solving</span>
+        <span class="skill-tag">Time Management</span>
+        <span class="skill-tag">Teamwork</span>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section>
+      <h2>Certifications</h2>
+      <ul class="cert-list">
+        <li>Exploratory Data Analysis (FutureSkills Prime)</li>
+        <li>Social Media Marketing Professional Certificate by Hootsuite (LinkedIn)</li>
+        <li>Project Management Foundations (LinkedIn)</li>
+        <li>Digital Marketing Foundations (LinkedIn)</li>
+        <li>Marketing Tools: Digital Marketing Tools and Services (LinkedIn)</li>
+        <li>Social Media Marketing Trends (LinkedIn)</li>
+        <li>Google Ads Essential Training (LinkedIn)</li>
+        <li>Become a Marketing Coordinator (LinkedIn)</li>
+        <li>Human Resources: Strategic Workforce Planning (LinkedIn)</li>
+        <li>Human Resources: Payroll (LinkedIn)</li>
+        <li>Google Sheets Essential Training (LinkedIn)</li>
+        <li>Word Essential Training (Microsoft 365) (LinkedIn)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Nitan Jasrotia. All rights reserved.
+  </footer>
+
+</body>
+</html>
